@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2437618FF6FC43E64CFA7128 /* Pack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A9B8FF7929232AF26B1F3B9 /* Pack.swift */; };
+		497FBC7EA8C215E476FF0B6C /* PackRipLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B65FE4FC16BBF5F0A39EDFF /* PackRipLiveActivity.swift */; };
+		4EB4F9B29559246BE267C0FB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08509FE07637F83522AB33A /* RootView.swift */; };
+		6594A62C608D101737E2DDA8 /* PackRipAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9180D9906B9D25DE50A785D /* PackRipAttributes.swift */; };
+		82FE9A8DDDAF99F74DB6865B /* PackRipAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9180D9906B9D25DE50A785D /* PackRipAttributes.swift */; };
+		AF05FDB58B9CD39DBABD617E /* CatchBackCompanionLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C53D04FE728FA8F938A82A4F /* CatchBackCompanionLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B3AF00B0BD1B3A402250B1D6 /* CatchBackCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F2401F54956090126BCD208 /* CatchBackCompanionApp.swift */; };
+		B5227794790F6BA0899C8220 /* RipEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9EB66A50C70DE0416A6749 /* RipEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4E9CD4E1645D8974A965492B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFBCE70478F338E5CA760A8C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F6282D8AA22CE8E4FD4CD21;
+			remoteInfo = CatchBackCompanionLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6E7D266C5647954C0336E14A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF05FDB58B9CD39DBABD617E /* CatchBackCompanionLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2F2401F54956090126BCD208 /* CatchBackCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatchBackCompanionApp.swift; sourceTree = "<group>"; };
+		3B65FE4FC16BBF5F0A39EDFF /* PackRipLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackRipLiveActivity.swift; sourceTree = "<group>"; };
+		4A9B8FF7929232AF26B1F3B9 /* Pack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pack.swift; sourceTree = "<group>"; };
+		77F25C1E7953E5099BF57A3D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B7D39B1266AFE60075235BF2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B9180D9906B9D25DE50A785D /* PackRipAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackRipAttributes.swift; sourceTree = "<group>"; };
+		C256D3CCF0D71D261A3CEBBF /* CatchBackCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CatchBackCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C53D04FE728FA8F938A82A4F /* CatchBackCompanionLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CatchBackCompanionLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA9EB66A50C70DE0416A6749 /* RipEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RipEngine.swift; sourceTree = "<group>"; };
+		F08509FE07637F83522AB33A /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		362B757C2A6846A4AD277642 /* Animation */ = {
+			isa = PBXGroup;
+			children = (
+				DA9EB66A50C70DE0416A6749 /* RipEngine.swift */,
+			);
+			path = Animation;
+			sourceTree = "<group>";
+		};
+		4543E755054B513590B947EE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C256D3CCF0D71D261A3CEBBF /* CatchBackCompanion.app */,
+				C53D04FE728FA8F938A82A4F /* CatchBackCompanionLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D7B446F2A53668BD453292F /* CatchBackCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				2F2401F54956090126BCD208 /* CatchBackCompanionApp.swift */,
+				77F25C1E7953E5099BF57A3D /* Info.plist */,
+				362B757C2A6846A4AD277642 /* Animation */,
+				D9D716B6119A69D2697C5294 /* Models */,
+				FCD49CAAF4C3E4310DC79A80 /* Views */,
+			);
+			path = CatchBackCompanion;
+			sourceTree = "<group>";
+		};
+		D318EDF31A7A849A790D3D42 /* CatchBackCompanionLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				B7D39B1266AFE60075235BF2 /* Info.plist */,
+				B9180D9906B9D25DE50A785D /* PackRipAttributes.swift */,
+				3B65FE4FC16BBF5F0A39EDFF /* PackRipLiveActivity.swift */,
+			);
+			path = CatchBackCompanionLiveActivity;
+			sourceTree = "<group>";
+		};
+		D9D716B6119A69D2697C5294 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4A9B8FF7929232AF26B1F3B9 /* Pack.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EA845FBB4A77C6B48EB5293B = {
+			isa = PBXGroup;
+			children = (
+				5D7B446F2A53668BD453292F /* CatchBackCompanion */,
+				D318EDF31A7A849A790D3D42 /* CatchBackCompanionLiveActivity */,
+				4543E755054B513590B947EE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FCD49CAAF4C3E4310DC79A80 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F08509FE07637F83522AB33A /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F6282D8AA22CE8E4FD4CD21 /* CatchBackCompanionLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0ACBA6EB5BB4D2A762B99AD7 /* Build configuration list for PBXNativeTarget "CatchBackCompanionLiveActivity" */;
+			buildPhases = (
+				EF24ACB1D98834A9F40E3603 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CatchBackCompanionLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = CatchBackCompanionLiveActivity;
+			productReference = C53D04FE728FA8F938A82A4F /* CatchBackCompanionLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4633D42BEC3FFF841A83633D /* CatchBackCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6CDB02914728F94CD685242 /* Build configuration list for PBXNativeTarget "CatchBackCompanion" */;
+			buildPhases = (
+				319833291325F24A34B46027 /* Sources */,
+				6E7D266C5647954C0336E14A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EF5EBA877AB1095D23D9AAFF /* PBXTargetDependency */,
+			);
+			name = CatchBackCompanion;
+			packageProductDependencies = (
+			);
+			productName = CatchBackCompanion;
+			productReference = C256D3CCF0D71D261A3CEBBF /* CatchBackCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AFBCE70478F338E5CA760A8C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2F6282D8AA22CE8E4FD4CD21 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					4633D42BEC3FFF841A83633D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1EC8C5B36DEF79ABCE2C4ABF /* Build configuration list for PBXProject "CatchBackCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EA845FBB4A77C6B48EB5293B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4633D42BEC3FFF841A83633D /* CatchBackCompanion */,
+				2F6282D8AA22CE8E4FD4CD21 /* CatchBackCompanionLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		319833291325F24A34B46027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3AF00B0BD1B3A402250B1D6 /* CatchBackCompanionApp.swift in Sources */,
+				2437618FF6FC43E64CFA7128 /* Pack.swift in Sources */,
+				82FE9A8DDDAF99F74DB6865B /* PackRipAttributes.swift in Sources */,
+				B5227794790F6BA0899C8220 /* RipEngine.swift in Sources */,
+				4EB4F9B29559246BE267C0FB /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF24ACB1D98834A9F40E3603 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6594A62C608D101737E2DDA8 /* PackRipAttributes.swift in Sources */,
+				497FBC7EA8C215E476FF0B6C /* PackRipLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EF5EBA877AB1095D23D9AAFF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F6282D8AA22CE8E4FD4CD21 /* CatchBackCompanionLiveActivity */;
+			targetProxy = 4E9CD4E1645D8974A965492B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0AFDABEF49B6CE35F3B4C932 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		224B6181A85BBD6789B9767C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CatchBackCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.catchbackcompanion.CatchBackCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		37FE233BF331F8941465E663 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = CatchBackCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.catchbackcompanion.CatchBackCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A537339B96ABE2E2F9BA9D7D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CatchBackCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.catchbackcompanion.CatchBackCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A7F2B46DEE30CD3958E9A59F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		BC14EE9B27A5A9295D129FDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = CatchBackCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.catchbackcompanion.CatchBackCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0ACBA6EB5BB4D2A762B99AD7 /* Build configuration list for PBXNativeTarget "CatchBackCompanionLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37FE233BF331F8941465E663 /* Debug */,
+				BC14EE9B27A5A9295D129FDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1EC8C5B36DEF79ABCE2C4ABF /* Build configuration list for PBXProject "CatchBackCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0AFDABEF49B6CE35F3B4C932 /* Debug */,
+				A7F2B46DEE30CD3958E9A59F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6CDB02914728F94CD685242 /* Build configuration list for PBXNativeTarget "CatchBackCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				224B6181A85BBD6789B9767C /* Debug */,
+				A537339B96ABE2E2F9BA9D7D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AFBCE70478F338E5CA760A8C /* Project object */;
+}

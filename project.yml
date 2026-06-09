@@ -1,0 +1,54 @@
+name: CatchBackCompanion
+options:
+  bundleIdPrefix: com.sushanth.catchbackcompanion
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  CatchBackCompanion:
+    type: application
+    platform: iOS
+    sources:
+      - path: CatchBackCompanion
+      - path: CatchBackCompanionLiveActivity/PackRipAttributes.swift
+    dependencies:
+      - target: CatchBackCompanionLiveActivity
+        embed: true
+        codeSign: true
+    info:
+      path: CatchBackCompanion/Info.plist
+      properties:
+        CFBundleDisplayName: CatchBack
+        UILaunchScreen:
+          UIColorName: ""
+        NSSupportsLiveActivities: true
+        UIBackgroundModes:
+          - remote-notification
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+
+  CatchBackCompanionLiveActivity:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: CatchBackCompanionLiveActivity
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sushanth.catchbackcompanion.CatchBackCompanion.LiveActivity
+    info:
+      path: CatchBackCompanionLiveActivity/Info.plist
+      properties:
+        CFBundleDisplayName: CatchBack Activity
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension

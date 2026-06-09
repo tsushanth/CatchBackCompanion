@@ -1,0 +1,17 @@
+{
+  "name": "expo-catchback-pack-rip",
+  "version": "0.1.0",
+  "description": "Expo config plugin that adds a native iOS ActivityKit Pack Rip Live Activity + Last Pull WidgetKit widget to a React Native (Expo) app.",
+  "main": "app.plugin.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "files": ["app.plugin.js", "build", "ios"],
+  "peerDependencies": {
+    "expo": ">=50.0.0"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "^7.0.0",
+    "typescript": "^5.0.0"
+  }
+}
